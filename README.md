@@ -113,7 +113,9 @@ Collaborative project for safer late-night travel across Delhi NCR. Key contribu
 An adaptive, two-way knowledge twin that uses temporal RAG to track how Elon Musk’s documented knowledge evolves instead of merely imitating his personality.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ShubhiDixit09/muskmelon/main/muskmelon-dashboard.png" alt="MuskMelon temporal knowledge twin dashboard" width="75%">
+  <a href="https://muskmelon-shubhidixit09.vercel.app/">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/muskmelon/main/muskmelon-dashboard.png" alt="MuskMelon temporal knowledge twin dashboard" width="75%">
+  </a>
 </p>
 
 ### **Workflow**
@@ -152,7 +154,7 @@ Next.js • React • TypeScript • Node.js • Temporal RAG • Weaviate Cloud
 
 Built for the **VibeWright Hackathon at Oblivion’26, NSUT**.
 
-**Repository:** [MuskMelon](https://github.com/ShubhiDixit09/muskmelon)
+**Repository:** [MuskMelon](https://github.com/ShubhiDixit09/muskmelon) • **Live App:** [Open MuskMelon](https://muskmelon-shubhidixit09.vercel.app/)
 
 ---
 
@@ -161,7 +163,9 @@ Built for the **VibeWright Hackathon at Oblivion’26, NSUT**.
 A night-routing system that finds better-lit walking paths within a user-defined detour limit, measuring actual unlit street exposure rather than relying on generic safety scores.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/chiraag-dashboard.webp" alt="CHIRAAG dashboard comparing shortest and better-lit walking routes in Central Delhi" width="75%">
+  <a href="https://chiraag-shubhidixit09.vercel.app/">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/chiraag-dashboard.webp" alt="CHIRAAG dashboard comparing shortest and better-lit walking routes in Central Delhi" width="75%">
+  </a>
 </p>
 
 ### **Workflow**
@@ -198,7 +202,7 @@ React • Vite • MapLibre GL • Python • FastAPI • NetworkX • PostgreSQ
 
 Built for the **Smart India Hackathon**.
 
-**Repository:** [CHIRAAG](https://github.com/ShubhiDixit09/CHIRAAG) *(private)*
+**Repository:** [CHIRAAG](https://github.com/ShubhiDixit09/CHIRAAG) *(private)* • **Live App:** [Open CHIRAAG](https://chiraag-shubhidixit09.vercel.app/)
 
 
 ---
@@ -257,7 +261,9 @@ Python • PyTorch • Hugging Face Transformers • Qwen2.5-VL • bitsandbytes
 A browser-based rescue command center that simulates leaderless drone coordination when communication networks and disaster infrastructure become unreliable.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ShubhiDixit09/nsut-JeevanMesh/main/jeevanmesh-dashboard.png" alt="JeevanMesh disaster-response swarm command center" width="75%">
+  <a href="https://jeevanmesh-shubhidixit09.vercel.app/">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/JMesh/main/jeevanmesh-dashboard.png" alt="JeevanMesh disaster-response swarm command center" width="75%">
+  </a>
 </p>
 
 ### **Workflow**
@@ -294,7 +300,7 @@ flowchart TD
 
 Next.js • React • TypeScript • Google Maps JavaScript API • Vite • Multi-Agent Simulation • Distributed Systems
 
-**Repository:** [JeevanMesh](https://github.com/ShubhiDixit09/nsut-JeevanMesh)
+**Repository:** [JeevanMesh](https://github.com/ShubhiDixit09/JMesh) • **Live App:** [Open JeevanMesh](https://jeevanmesh-shubhidixit09.vercel.app/)
 
 ---
 
@@ -350,7 +356,9 @@ Built for the **Build with Gemma Hackathon, AIMS-DTU**.
 An AI decision-support system for rural wool entrepreneurs that compares selling and processing choices using buyer evidence, real costs, constraints and uncertainty instead of giving generic advice.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ShubhiDixit09/Oon-Nirnay-AWS/main/assets/oon-nirnay-dashboard.png" alt="Oon Nirnay dashboard" width="75%">
+  <a href="https://partyrock.aws/u/shubhidixit/YF8fKzGqq/or-Oon-Nirnay">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/Oon-Nirnay-AWS/main/assets/oon-nirnay-dashboard.png" alt="Oon Nirnay dashboard" width="75%">
+  </a>
 </p>
 
 ### **Workflow**
@@ -369,7 +377,7 @@ AWS PartyRock • Generative AI • LLMs • Prompt Engineering • Multi-Widget
 
 Built for the **Women Who Master Hackathon**.
 
-**Live App:** [Oon Nirnay](https://partyrock.aws/u/shubhidixit/YF8fKzGqq/or-Oon-Nirnay)
+**Live App:** [Oon Nirnay](https://partyrock.aws/u/shubhidixit/YF8fKzGqq/or-Oon-Nirnay) • **Repository:** [Oon Nirnay](https://github.com/ShubhiDixit09/Oon-Nirnay-AWS)
 
 ---
 
@@ -378,7 +386,9 @@ Built for the **Women Who Master Hackathon**.
 A full-stack scheduling platform that converts academic requirements into conflict-checked, preference-aware university timetables.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ShubhiDixit09/ChronoSync-updated/main/chronosync-dashboard.png" alt="ChronoSync timetable dashboard" width="75%">
+  <a href="https://chronosync-shubhidixit09.vercel.app/">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ChronoSync-updated/main/chronosync-dashboard.png" alt="ChronoSync timetable dashboard" width="75%">
+  </a>
 </p>
 
 ### **Workflow**
@@ -414,7 +424,7 @@ flowchart LR
 
 Next.js • React • TypeScript • Python • FastAPI • Pydantic • Genetic Algorithms • Tabu Search • Docker
 
-**Repository:** [ChronoSync](https://github.com/ShubhiDixit09/ChronoSync-updated)
+**Repository:** [ChronoSync](https://github.com/ShubhiDixit09/ChronoSync-updated) • **Live App:** [Open ChronoSync](https://chronosync-shubhidixit09.vercel.app/)
 
 ---
 
