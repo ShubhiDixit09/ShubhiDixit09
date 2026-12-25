@@ -60,6 +60,54 @@ Built by **Team ShriHarivansh, DTU**, for the **Seva First Innovation Challenge 
 
 ---
 
+## **Ghar Tak | घर तक: Night-Safety Route Planner for Delhi NCR**
+
+A free, no-login navigation web app that compares late-night walking, metro and cab routes across Delhi NCR, scoring each option for the exact hour you travel based on lit roads, open places, quiet stretches and nearby help.
+
+<p align="center">
+  <a href="https://www.ghartak.space">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/ghartak-dashboard.png" alt="Ghar Tak dark mode route comparison from Rajiv Chowk to Hauz Khas Village at 11:00 pm showing night scores, quiet stretches, nearby police and hospitals, and SOS controls" width="75%">
+  </a>
+</p>
+
+### **Workflow**
+
+`Origin & Destination` &nbsp;&nbsp;→&nbsp;&nbsp; `OSRM + Metro Routing` &nbsp;&nbsp;→&nbsp;&nbsp; `Time-Aware Sampling` &nbsp;&nbsp;→&nbsp;&nbsp; `7-Factor Night Score` &nbsp;&nbsp;→&nbsp;&nbsp; `Quiet-Stretch & Help Mapping` &nbsp;&nbsp;→&nbsp;&nbsp; `Trip Check-Ins & Live Link`
+
+* Evaluates up to three route options across **366,631 road ways, ~63,000 places, 3,251 mapped CCTV cameras, 194 bus routes and 34 metro/RRTS line directions**, built from OpenStreetMap, Overture Maps and NASA Black Marble night-light data.
+* Samples every route every **15 m on foot** or **25 m by car** at the hour you would pass, combining **7 weighted factors** (open shops, longest quiet stretch, light, road type, reachable help, CCTV and transit) while showing clear trade-offs like extra minutes for fewer dark stretches.
+* Adds a **30-minute "best time to leave" curve (6 pm to 3 am)**, labels assumed vs. tagged opening hours honestly, and skips missing factors like sparse CCTV instead of penalising routes as zero.
+* Surfaces **2,332 hospitals and 160 police stations** with one-tap calling along the path, an always-on **SOS panel** (112, 1091, 181, 1098, 102, 1090), **Walk + Metro** service-hour checks, and **Me, Teen, Parent and Elder** profiles.
+* Runs live **Trip mode** check-ins for going off route, stopping too long, running late or sudden vehicle speed on foot (60-second alarm with trusted-contact SMS draft), plus expiring **`/t/...` live family links** backed by Upstash Redis.
+* Works as an **installable English/Hindi PWA** with offline helplines, responsive light and dark MapLibre GL themes, **gesture-aware camera framing** that stops mobile zoom oscillation, and **privacy-safe analytics** that strip trip URLs and skip duplicate query updates.
+
+<details>
+<summary><b>View architecture</b></summary>
+
+```mermaid
+flowchart LR
+    D["OSM + Overture + NASA Black Marble"] --> B["Python dataset pipeline"]
+    B --> API["Next.js API routes"]
+    Q["Trip request + departure time"] --> API
+    API --> R["OSRM + Metro graph"]
+    R --> S["7-factor time-aware scorer"]
+    S --> UI["MapLibre GL + PWA UI"]
+    UI --> T["Trip mode + check-in rules"]
+    T --> L["Upstash Redis live link (/t/id)"]
+```
+
+</details>
+
+### **Tech Stack**
+
+Next.js • React • TypeScript • MapLibre GL • GeoJSON • OpenStreetMap • Overture Maps • NASA Black Marble • OSRM • Photon API • Upstash Redis • Python • DuckDB • PWA • Vercel
+
+Collaborative project for safer late-night travel across Delhi NCR. Key contributions include light and dark theme architecture, mobile viewport and light-mode map fixes, MapLibre camera-framing stability, layer popup UX and privacy-safe analytics deduplication.
+
+**Live App:** [Open Ghar Tak](https://www.ghartak.space) • **Repository:** [Ghar Tak](https://github.com/ShubhiDixit09/rasta-delhi-ncr-copy)
+
+---
+
 ## **MuskMelon — Version-Controlled Digital Twin of Elon Musk**
 
 An adaptive, two-way knowledge twin that uses temporal RAG to track how Elon Musk’s documented knowledge evolves instead of merely imitating his personality.
