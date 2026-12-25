@@ -304,50 +304,56 @@ Next.js • React • TypeScript • Google Maps JavaScript API • Vite • Mul
 
 ---
 
-## **NyayaBot + ShieldAI — Local-First Legal Action Engine**
+## **PramaanBot | प्रमाणबॉट: Privacy-First Indian Legal Workspace**
 
-A local-first legal assistance system that turns an English, Hindi or Hinglish grievance into grounded legal information, actionable procedures and draft documents.
+A web-based legal assistance platform that turns everyday problems in English, Hindi, or Hinglish into source-linked legal information, structured case files, guided checklists, and ready-to-review drafts.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ShubhiDixit09/NyayaBot.ShieldAI/main/nyayabot-dashboard.png" alt="NyayaBot legal assistance dashboard" width="75%">
+  <a href="https://pramaan-bot-shubhidixit09.vercel.app/">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/pramaanbot-dashboard.png" alt="PramaanBot case workspace showing a Delhi security deposit dispute in Hinglish, action plan, expanded legal research, and Source review trust score" width="75%">
+  </a>
 </p>
 
 ### **Workflow**
 
-`React UI`   →   `FastAPI`   →   `ShieldAI Input Guards`   →   `Hierarchical Legal Retrieval`   →   `Tool Workflow`   →   `Optional Gemma`   →   `Output Verification`   →   `SQLite Audit Trail`
+`Grievance (EN / HI / Hinglish)` &nbsp;&nbsp;→&nbsp;&nbsp; `Encrypted Case Vault` &nbsp;&nbsp;→&nbsp;&nbsp; `Evidence Entity Extraction` &nbsp;&nbsp;→&nbsp;&nbsp; `ShieldAI Checks` &nbsp;&nbsp;→&nbsp;&nbsp; `Hierarchical Legal Retrieval` &nbsp;&nbsp;→&nbsp;&nbsp; `Action Plan & Drafts` &nbsp;&nbsp;→&nbsp;&nbsp; `Trust Report`
 
-* Uses hierarchical offline retrieval to identify the relevant legal domain before narrowing the result to supporting provisions.
-* Combines local **TF-IDF retrieval** with an optional Ollama/Gemma layer; a deterministic fallback keeps core workflows usable without the model.
-* Applies ShieldAI checks for prompt-injection patterns, configured PII masking, citation presence, grounding and mandatory legal disclaimers.
-* Produces practical outputs including procedure checklists, evidence records, case actions and downloadable legal-document drafts.
-* Coordinates statutory search, procedure lookup, evidence handling, drafting and verification through a structured tool-driven workflow.
-* Stores cases and actions in SQLite with explicit transactions, idempotency validation and compare-and-swap updates for conflict-safe writes.
-* Records validation results and execution history so each answer remains traceable rather than appearing as an unexplained model response.
+* Protects private case files, evidence, drafts, and progress inside an **AES-256-GCM encrypted browser vault** (IndexedDB with PBKDF2 SHA-256, 310,000 iterations), complete with encrypted backup, restore, and instant lock. No case data syncs to a cloud database.
+* Searches **33 curated statutory provisions across 14 Indian Acts** (including BNS, BNSS, BSA, Consumer Protection, RTI, Transfer of Property, Contract, Motor Vehicles, NI, IT, Domestic Violence, Payment of Wages, Delhi Rent Control, and RERA) using **hierarchical TF-IDF retrieval** that ranks relevant Acts first and then sections, with jurisdiction filtering.
+* Parses uploaded PDF and text evidence locally to detect document type and extract **dates, INR amounts, parties, and key clauses**, feeding those findings back into case analysis instead of leaving attachments unread.
+* Runs **ShieldAI safeguards** (also extracted as a standalone, dependency-free Python package) to mask Aadhaar, phone, email, and PAN patterns, block prompt-injection attempts, check section references against attached sources, and enforce a legal-information disclaimer.
+* Shows an explainable **Source review score** alongside every answer (citation coverage, section-reference checks, PII safety, disclaimer presence, and stated limitations), making it clear what the sources support and what still needs verification.
+* Keeps external AI strictly opt-in: the public FastAPI endpoint supports **explicitly consented Google Gemini explanations** for generic, PII-free questions only, while the local backend option supports loopback-only **Ollama/Gemma** with a deterministic offline fallback.
+* Turns guidance into action with **3 resumable procedure checklists** (Consumer Complaint, RTI Request, Police Complaint) and **4 fact-bound document drafts** (Legal Notice, Police Complaint, RTI Application, Consumer Complaint) with local PDF export (plus ReportLab on the backend).
+* Backs the local FastAPI server with **SQLite (13 legal domain tables plus 3 supporting tables)**, atomic Unit of Work transactions, compare-and-swap revision checks, idempotency keys, tombstone soft deletes, and **18 backend tests**.
 
 <details>
 <summary><b>View architecture</b></summary>
 
 ```mermaid
 flowchart LR
-    U["Citizen query"] --> UI["React UI"]
-    UI --> API["FastAPI"]
-    API --> IN["ShieldAI input checks"]
-    IN --> RG["Hierarchical retrieval"]
-    RG --> WF["Legal tools + optional Gemma"]
-    WF --> OUT["Citation + safety checks"]
-    OUT --> DB["SQLite audit trail"]
-    DB --> UI
+    U["Citizen input (EN / HI / Hinglish)"] --> UI["React + TypeScript UI"]
+    UI --> V["AES-256-GCM Browser Vault (IndexedDB)"]
+    UI --> DOC["Evidence Parser (dates, INR, parties)"]
+    UI --> API["FastAPI Gateway"]
+    API --> IN["ShieldAI Input Guards (PII + injection)"]
+    IN --> RAG["Hierarchical TF-IDF Retrieval (33 provisions, 14 Acts)"]
+    RAG --> AI["Local Fallback / Opt-in Gemini / Local Gemma"]
+    AI --> OUT["Citation & Disclaimer Verification"]
+    OUT --> ACT["Checklists, Drafts & PDF Export"]
+    ACT --> V
+    OUT --> DB["Local SQLite + Audit History"]
 ```
 
 </details>
 
 ### **Tech Stack**
 
-React • TypeScript • Python • FastAPI • SQLite • TF-IDF • Ollama • Gemma • ReportLab • Pytest
+React • TypeScript • Vite • Python • FastAPI • Web Crypto (AES-256-GCM / PBKDF2) • IndexedDB • SQLite • TF-IDF Retrieval • ShieldAI • ReportLab • Google Gemini (Opt-in) • Ollama / Gemma • Pytest • Vercel
 
-Built for the **Build with Gemma Hackathon, AIMS-DTU**.
+Evolved from **NyayaBot + ShieldAI** (originally built for the **Build with Gemma Hackathon, AIMS-DTU**) into a live web platform with encrypted local storage, expanded statutory coverage, and evidence parsing.
 
-**Repository:** [NyayaBot + ShieldAI](https://github.com/ShubhiDixit09/NyayaBot.ShieldAI)
+**Live App:** [Open PramaanBot](https://pramaan-bot-shubhidixit09.vercel.app/) • **Repository:** [PramaanBot](https://github.com/ShubhiDixit09/PramaanBot)
 
 ---
 
