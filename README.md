@@ -10,6 +10,56 @@ I enjoy solving algorithmic challenges, building intelligent systems, and applyi
 
 ---
 
+## **TAAL | ताल: Coordinating Urban Crowds, Transit & Energy**
+
+A community-first urban digital twin that explores how staggering the timing of human decisions can reduce synchronized transport and electricity demand without increasing infrastructure capacity.
+
+<p align="center">
+  <a href="https://taal-uznh.onrender.com/">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/taal-dashboard.png" alt="TAAL Corridor Digital Twin showing the Red Fort exit, transit, EV charging, protected residential lanes and live node inspector" width="75%">
+  </a>
+</p>
+
+### **Workflow**
+
+`Aggregate Event Data` &nbsp;&nbsp;→&nbsp;&nbsp; `Decision-Phase Index` &nbsp;&nbsp;→&nbsp;&nbsp; `Cascade Forecast` &nbsp;&nbsp;→&nbsp;&nbsp; `Digital Twin` &nbsp;&nbsp;→&nbsp;&nbsp; `Resident Shield` &nbsp;&nbsp;→&nbsp;&nbsp; `Voluntary Visitor Recommendations` &nbsp;&nbsp;→&nbsp;&nbsp; `Live Feedback`
+
+* Models how a synchronized monument exit can propagate through **Metro congestion, e-rickshaw demand, EV charging and electricity infrastructure** across Old Delhi.
+* Adapts the **Kuramoto order parameter** into a Decision-Phase Index, using harmonic diagnostics to detect hidden bimodal crowd surges beyond simple footfall counts.
+* Builds a time-stepped **Corridor Digital Twin** with matched-seed baseline and intervention simulations, comparing queue lengths, feeder loads and resident spillover while explicitly accounting for voluntary waiting.
+* Uses **cascade lag analysis, reflexive forecasting, chronological OLS and seeded Monte Carlo experiments** to evaluate timing-sensitive demand and uncertainty.
+* Enforces **Resident Shield and anti-herding guardrails** in the backend, automatically vetoing unsafe diversions and preserving a traceable intervention audit.
+* Closes the loop through a **mobile Visitor Pass**, voluntary exit recommendations, demo Phase Credits and reversible choices, with live SSE updates and SQLite-backed records.
+* Supports custom corridors, privacy-aware aggregate CSV/JSON ingestion and deduplicated simulated ESP32 sensor packets. **14/14 backend verification tests passed.**
+
+<details>
+<summary><b>View architecture</b></summary>
+
+```mermaid
+flowchart LR
+    D["Aggregate event data"] --> P["Privacy-aware ingestion"]
+    P --> A["DPI + cascade forecasting"]
+    A --> T["Matched digital twin"]
+    T --> G["Intervention scoring + Resident Shield"]
+    G --> O["Operator review"]
+    V["Visitor Pass"] --> S["Sessions + credit ledger"]
+    S --> F["SSE + feedback"]
+    F --> T
+    F --> O
+```
+
+</details>
+
+### **Tech Stack**
+
+Python • JavaScript • HTML/CSS • SQLite • REST APIs • Server-Sent Events • Canvas/SVG • C++20 Reference Engine • Monte Carlo Simulation • Render
+
+Built by **Team ShriHarivansh, DTU**, for the **Seva First Innovation Challenge 2026 (Local Community-Level Innovation)**. Working research prototype; field calibration is pending.
+
+**Repository:** [TAAL](https://github.com/ShubhiDixit09/taal) • **Live Prototype:** [Open TAAL](https://taal-uznh.onrender.com/) • **Demo Video:** [YouTube](https://youtu.be/AvT05BO6oPg)
+
+---
+
 ## **MuskMelon — Version-Controlled Digital Twin of Elon Musk**
 
 An adaptive, two-way knowledge twin that uses temporal RAG to track how Elon Musk’s documented knowledge evolves instead of merely imitating his personality.
