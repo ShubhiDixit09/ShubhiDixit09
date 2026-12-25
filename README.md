@@ -66,7 +66,7 @@ A free, no-login navigation web app that compares late-night walking, metro and 
 
 <p align="center">
   <a href="https://www.ghartak.space">
-    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/ghartak-dashboard.png" alt="Ghar Tak light mode route comparison from Rajiv Chowk to Hauz Khas Village at 11:00 pm showing night scores, quiet stretches, nearby police and hospitals, and SOS controls" width="75%">
+    <img src="https://raw.githubusercontent.com/ShubhiDixit09/ShubhiDixit09/main/assets/ghartak-dashboard-light.png" alt="Ghar Tak light mode route comparison from Rajiv Chowk to Hauz Khas Village at 11:00 pm showing night scores, quiet stretches, nearby police and hospitals, and SOS controls" width="75%">
   </a>
 </p>
 
